@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College ID Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Arial', sans-serif;
+        }
+
+        .id-card {
+            width: 350px;
+            height: 550px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .college-logo {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .college-name {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .college-location {
+            font-size: 12px;
+            opacity: 0.9;
+        }
+
+        .photo-section {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .student-photo {
+            width: 120px;
+            height: 150px;
+            border-radius: 8px;
+            border: 3px solid #667eea;
+            object-fit: cover;
+            background-color: #f0f0f0;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .info-row {
+            margin-bottom: 15px;
+        }
+
+        .info-label {
+            font-size: 11px;
+            color: #667eea;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-value {
+            font-size: 14px;
+            color: #333;
+            margin-top: 4px;
+            font-weight: 600;
+        }
+
+        .horizontal-line {
+            height: 1px;
+            background-color: #ddd;
+            margin: 15px 0;
+        }
+
+        .id-number {
+            background-color: #f5f5f5;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .id-label {
+            font-size: 10px;
+            color: #999;
+            text-transform: uppercase;
+        }
+
+        .id-value {
+            font-size: 16px;
+            color: #333;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-top: 5px;
+        }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            background-color: #f9f9f9;
+            border-top: 1px solid #ddd;
+        }
+
+        .validity {
+            text-align: center;
+        }
+
+        .validity-label {
+            font-size: 9px;
+            color: #999;
+            text-transform: uppercase;
+        }
+
+        .validity-date {
+            font-size: 12px;
+            color: #333;
+            font-weight: bold;
+            margin-top: 3px;
+        }
+
+        .signature {
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 5px;
+            font-size: 10px;
+        }
+
+        .signature-label {
+            font-size: 9px;
+            color: #999;
+            text-transform: uppercase;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="id-card">
+        <!-- Header -->
+        <div class="card-header">
+            <div class="college-logo">🎓</div>
+            <div class="college-name">XYZ University</div>
+            <div class="college-location">City, Country</div>
+        </div>
+
+        <!-- Photo Section -->
+        <div class="photo-section">
+            <img class="student-photo" src="../image/user.png" alt="Student Photo">
+        </div>
+
+        <!-- Body -->
+        <div class="card-body">
+            <div class="info-row">
+                <div class="info-label">Full Name</div>
+                <div class="info-value">Anmol Kumar</div>
+            </div>
+
+            <div class="info-row">
+                <div class="info-label">Student ID</div>
+                <div class="info-value">STU-2024-001</div>
+            </div>
+
+            <div class="info-row">
+                <div class="info-label">Course</div>
+                <div class="info-value">BCA</div>
+            </div>
+
+            <div class="info-row">
+                <div class="info-label">Department</div>
+                <div class="info-value">Engineering</div>
+            </div>
+
+            <div class="horizontal-line"></div>
+
+            <div class="id-number">
+                <div class="id-label">Card Number</div>
+                <div class="id-value">1234 5678 9012 3456</div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="card-footer">
+            <div class="validity">
+                <div class="validity-label">Valid Until</div>
+                <div class="validity-date">2026</div>
+            </div>
+            <div class="signature">
+                <div class="signature-label">Director</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
